@@ -1,1 +1,1 @@
-Ground truth data for inventory management.
+Groundtruth data for inventory-management

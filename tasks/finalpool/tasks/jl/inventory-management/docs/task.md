@@ -1,1 +1,5 @@
-Track inventory levels and manage stock for a small retail business.
+# Task: inventory-management
+
+## Description
+Complete the implementation for inventory-management
+

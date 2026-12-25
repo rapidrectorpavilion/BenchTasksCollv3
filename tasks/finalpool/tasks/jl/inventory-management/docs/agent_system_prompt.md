@@ -1,1 +1,4 @@
-You are a helpful assistant. Please process the user's request.
+# Agent System Prompt
+
+## General Requirements
+Please complete the implementation for inventory-management in a beautiful way!
